@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>技术支持 / Support — 发呆解压盒 · Pocket Sensory</title>
+  <meta name="description" content="发呆解压盒 / Pocket Sensory Official Support, FAQ, Purchase Restoration & Feedback." />
+  <style>
+    :root {
+      --bg: #0b0b0a;
+      --card: #141312;
+      --border: rgba(242, 226, 204, 0.14);
+      --text: #f2ece2;
+      --muted: #a69c90;
+      --accent: #e5c399;
+      --pill: rgba(229, 195, 153, 0.12);
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at 50% 0%, #1b1815 0%, var(--bg) 52%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 36px 20px 72px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 32px;
+    }
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .brand-title {
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .brand-sub {
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      flex-shrink: 0;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .lang-btn.active {
+      background: var(--text);
+      color: #11100f;
+    }
+    .hero-badge {
+      display: inline-block;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      background: var(--pill);
+      border: 1px solid rgba(229, 195, 153, 0.25);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 30px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 28px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 18px;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    h3 {
+      margin: 16px 0 6px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+    }
+    h3:first-of-type { margin-top: 4px; }
+    p {
+      margin: 0 0 10px;
+      color: #ded6cb;
+      font-size: 15px;
+    }
+    p:last-child { margin-bottom: 0; }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      background: var(--text);
+      color: #11100f;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 10px 20px;
+      border-radius: 999px;
+      text-decoration: none;
+      transition: opacity 0.18s ease;
+    }
+    .btn:hover { opacity: 0.88; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <a class="brand-title" href="./index.html">发呆解压盒 · Pocket Sensory</a>
+        <span class="brand-sub">402Studio</span>
+      </div>
+      <div class="lang-switch" role="tablist" aria-label="Language">
+        <button id="btn-zh" class="lang-btn" type="button" onclick="setLang('zh')">中文</button>
+        <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- Simplified Chinese -->
+    <main id="content-zh">
+      <span class="hero-badge">官方技术支持 · Official Support</span>
+      <h1>技术支持与常见问题</h1>
+      <div class="meta">适用应用：发呆解压盒（Pocket Sensory）· 开发者：402Studio</div>
+
+      <div class="card">
+        <h2>常见问题 (FAQ)</h2>
+
+        <h3>1. 更换手机或重装后，如何恢复已购买的全部藏品？</h3>
+        <p>请确认您的 iPhone 已登录购买时使用的同一个 Apple ID，然后打开「发呆解压盒」，点击首页右上角<strong>「设置」→「恢复购买」</strong>（或在解锁藏品弹窗底部点击「恢复购买」），系统会通过 Apple StoreKit 2 自动免费恢复您的永久权益。</p>
+
+        <h3>2. 为什么体验时没有震动或听不到声音？</h3>
+        <p>请按以下三步检查：<br />
+        ① 检查 iPhone 侧边静音拨片 / 操作按钮，关闭静音模式并适当调高媒体音量；<br />
+        ② 打开 iPhone <strong>系统设置 → 声音与触感反馈</strong>，确认已开启<strong>「系统触感反馈」</strong>；<br />
+        ③ 在 App 右上角「设置」中检查应用内音量滑条与震动强度是否被调至最低。</p>
+
+        <h3>3. 免费体验与一次买断解锁规则是什么？</h3>
+        <p>首页前 3 件精选器物（音叉推牌、磁吸口红、蒸汽环线）<strong>永久免费使用</strong>；其余 8 件藏品均提供 <strong>1 次完整 60 秒交互试用</strong>。一次买断「解锁全部藏品」即可永久解锁全部 11 件及后续持续新增的器物，无订阅、无续费、无广告。</p>
+
+        <h3>4. 应用需要联网吗？</h3>
+        <p>不需要。所有 3D 场景、ASMR 声景与线性马达震动均支持 <strong>100% 离线运行</strong>（仅购买或恢复内购时需要连接 Apple App Store）。</p>
+      </div>
+
+      <div class="card">
+        <h2>联系我们与问题反馈</h2>
+        <p>如果您遇到任何使用问题、希望反馈 Bug，或有期待加入的新 3D 解压器物与声景灵感，欢迎通过下方通道提交反馈，我们会尽快回复并持续优化体验：</p>
+        <p>
+          <a class="btn" href="https://github.com/linqibin/edc/issues" target="_blank" rel="noopener noreferrer">提交反馈 / 联系支持</a>
+        </p>
+        <p style="margin-top: 14px; font-size: 13px; color: var(--muted);">
+          查看我们的隐私承诺：<a href="./privacy.html">隐私政策（不收集任何个人数据）</a>
+        </p>
+      </div>
+    </main>
+
+    <!-- English -->
+    <main id="content-en" class="hidden">
+      <span class="hero-badge">Official Support · 402Studio</span>
+      <h1>Support &amp; Frequently Asked Questions</h1>
+      <div class="meta">App: Pocket Sensory (发呆解压盒) · Developer: 402Studio</div>
+
+      <div class="card">
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>1. How do I restore my purchase on a new iPhone or after reinstalling?</h3>
+        <p>Ensure you are signed in with the same Apple ID used for your original purchase. Open Pocket Sensory, tap the top-right <strong>Settings</strong> pill on the Home screen, and tap <strong>Restore Purchases</strong> (or tap <strong>Restore Purchases</strong> on the Unlock Full Collection sheet). Apple StoreKit 2 will restore your permanent unlock immediately at no charge.</p>
+
+        <h3>2. Why am I not feeling haptics or hearing sound?</h3>
+        <p>Please check:<br />
+        1) Turn off Silent Mode on your iPhone and raise media volume;<br />
+        2) Open iOS <strong>Settings &rarr; Sounds &amp; Haptics</strong> and verify <strong>System Haptics</strong> is enabled;<br />
+        3) Check the in-app Volume slider and Haptic Strength inside the top-right Settings menu.</p>
+
+        <h3>3. How do the free objects, 60-second preview, and one-time unlock work?</h3>
+        <p>The first 3 curated objects (Fork Slider, Glaze Lipstick, and Alpine Steam Express) are <strong>free forever</strong>. Each of the remaining 8 objects includes one full <strong>60-second interactive preview</strong>. A single one-time Non-Consumable purchase unlocks all 11 objects plus future additions permanently—no subscriptions and no ads.</p>
+
+        <h3>4. Does Pocket Sensory work offline?</h3>
+        <p>Yes. All 3D scenes, spatial ASMR soundscapes, and Core Haptics work <strong>100% offline</strong>. An internet connection is only needed when purchasing or restoring your App Store unlock.</p>
+      </div>
+
+      <div class="card">
+        <h2>Contact &amp; Feedback</h2>
+        <p>Found an issue, have a question, or want to suggest a new 3D sensory instrument or ambient soundscape? Reach out anytime via our support tracker:</p>
+        <p>
+          <a class="btn" href="https://github.com/linqibin/edc/issues" target="_blank" rel="noopener noreferrer">Submit Feedback / Get Support</a>
+        </p>
+        <p style="margin-top: 14px; font-size: 13px; color: var(--muted);">
+          Read our privacy commitment: <a href="./privacy.html#en">Privacy Policy (Data Not Collected)</a>
+        </p>
+      </div>
+    </main>
+
+    <footer>
+      <span>&copy; 2027 402Studio · 发呆解压盒 / Pocket Sensory</span>
+      <span>
+        <a href="./index.html">Home</a> &middot;
+        <a href="./support.html">Support / 技术支持</a> &middot;
+        <a href="./privacy.html">Privacy / 隐私政策</a>
+      </span>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var isZh = lang === 'zh';
+      document.getElementById('content-zh').classList.toggle('hidden', !isZh);
+      document.getElementById('content-en').classList.toggle('hidden', isZh);
+      document.getElementById('btn-zh').classList.toggle('active', isZh);
+      document.getElementById('btn-en').classList.toggle('active', !isZh);
+      document.documentElement.lang = isZh ? 'zh-Hans' : 'en';
+    }
+    (function () {
+      var hash = (window.location.hash || '').toLowerCase();
+      if (hash === '#en') { setLang('en'); return; }
+      if (hash === '#zh') { setLang('zh'); return; }
+      var navLang = (navigator.language || 'en').toLowerCase();
+      setLang(navLang.startsWith('zh') ? 'zh' : 'en');
+    })();
+  </script>
+</body>
+</html>
